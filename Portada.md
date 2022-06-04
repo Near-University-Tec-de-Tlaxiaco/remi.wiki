@@ -1,7 +1,7 @@
 
 
 > ## INSTITUTO TECNOLOGICO DE TLAXIACO
-> ### INGENIERÓA DE SOFTWARE
+> ### INGENIERÍA DE SOFTWARE
 > ### Trabajo: 
 > ### Docente: Ing. José Alfredo Román Cruz
 > ### Ingeniería en Sistemas Computacionales
