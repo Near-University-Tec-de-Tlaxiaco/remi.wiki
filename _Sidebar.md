@@ -2,10 +2,11 @@
 ****
 * ### [Portada](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/wiki/Portada)
 * ### [Indice](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/wiki/%C3%8Dndice)
-* ### [Lista de Ilustraciones](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/wiki/Lista-de-Ilustraciones)
+* ### [Lista de Figuras](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/wiki/Lista-de-Ilustraciones)
 * ### [Lista de Tablas](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/wiki/Lista-de-Tablas)
 * ### [Introducción](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/wiki/Introducci%C3%B3n)
 * ### [Participantes en el Proyecto](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/wiki/Participantes-en-el-Proyecto)
+* ### [Descripción del sistema](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/wiki/Descripción-del-sistema)
 * ### [Objetivos del Sistema](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/wiki/Objetivos-del-Sistema)
 * ### [Catálogo de Requisitos del Sistema](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/wiki/Cat%C3%A1logo-de-Requisitos-del-Sistema)
 > * ### [Requisitos de Almacenamiento de Información](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/wiki/Requisitos-de-Almacenamiento-de-Informaci%C3%B3n)
