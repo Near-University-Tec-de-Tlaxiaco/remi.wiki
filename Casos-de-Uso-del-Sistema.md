@@ -1,76 +1,45 @@
-![image](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/blob/main/img/RF.png)
+![Casos de Uso](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/blob/main/img/Casos%20de%20uso.png)
 
-_Ilustración 8. Lista de Requisitos Funcionales._
-
-***
-
-![RF1](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/blob/main/img/RF_01.png)
-
-_Ilustración 9. Información al usuario._
+_Ilustración 18. Representación de Casos de Uso del Sistema._
 
 ⠀⠀⠀
 
-![TRF1](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/blob/main/img/TRF1.png)
 
-_Tabla 10. Requsito funcional 01._
+![Caso 1](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/blob/main/img/Caso%20de%20uso%201.png)
 
-***
-![RF2](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/blob/main/img/RF_02.png)
-
-_Ilustración 10. Inicio de sesión con usuario._
+_Tabla 16. Caso de uso 1._
 
 ⠀⠀⠀
 
-![TRF2](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/blob/main/img/TRF2.png)
 
-_Tabla 11. Requsito funcional 02._
+![Caso 2](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/blob/main/img/Caso%20de%20uso%202.png)
 
-***
-
-![RF3](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/blob/main/img/RF_03.png)
-
-_Ilustración 11. Actualización de usuario._
+_Tabla 16. Caso de uso 2._
 
 ⠀⠀⠀
 
-![TRF3](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/blob/main/img/TRF3.png)
 
-_Tabla 12. Requsito funcional 03._
+![Caso 3](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/blob/main/img/Caso%20de%20uso%203.png)
 
-***
-
-![image](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/blob/main/img/RF_04.png)
-
-_Ilustración 12. Actualización de suscripción._
+_Tabla 18. Caso de uso 3._
 
 ⠀⠀⠀
 
-![TRF4](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/blob/main/img/TRF4.png)
 
-_Tabla 13. Requsito funcional 04._
+![Caso 4](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/blob/main/img/Caso%20de%20uso%204.png)
 
-***
-
-![image](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/blob/main/img/RF_05.png)
-
-_Ilustración 13. Envío de facturas._
+_Tabla 19. Caso de uso 4._
 
 ⠀⠀⠀
 
-![TRF5](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/blob/main/img/TRF5.png)
 
-_Tabla 14. Requsito funcional 05._
+![Caso 5](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/blob/main/img/Caso%20de%20uso%205.png)
 
-***
-
-![image](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/blob/main/img/RF_06.png)
-
-_Ilustración 14. Unión a grupos._
+_Tabla 20. Caso de uso 5._
 
 ⠀⠀⠀
 
-![TRF6](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/blob/main/img/TRF6.png)
 
-_Tabla 15. Requsito funcional 06._
+![Caso 6](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/blob/main/img/Caso%20de%20uso%206.png)
 
-
+_Tabla 21. Caso de uso 6._
