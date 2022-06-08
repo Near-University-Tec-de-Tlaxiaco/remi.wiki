@@ -36,3 +36,5 @@ Figura 17. Representación del Usuario.
 Figura 18. Representación de Casos de Uso del Sistema.
 
 Figura 19. Lista de Requisitos No Funcionales.
+
+Figura 20. Diagrama de clases.
