@@ -18,7 +18,7 @@
 * ### [Matriz de Rastreabilidad Objetivos/Requisitos](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/wiki/Matriz-de-Rastreabilidad-de-Objetivos)
 * ### [Diagrama de clases](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/wiki/Diagrama-de-clases)
 * ### [Metodología de desarrollo](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/wiki/metodología-de-desarrollo)
-* ### [Diseño de mock-up](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/wiki/Diseño-de-mock-up-)
+* ### [Diseño de mock-up](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/wiki/Diseño-de-mock-up)
 * ### [Codificación de contrato](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/wiki/Codificación-de-contrato)
 * ### [Pruebas](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/wiki/Pruebas)
 * ### [Conclusión](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/wiki/Conclusión)
