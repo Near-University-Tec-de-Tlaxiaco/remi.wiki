@@ -16,6 +16,10 @@
 > > * ### [Casos de Uso del Sistema](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/wiki/Casos-de-Uso-del-Sistema)
 > * ### [Requisitos No Funcionales](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/wiki/Requisitos-No-Funcionales)
 * ### [Matriz de Rastreabilidad Objetivos/Requisitos](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/wiki/Matriz-de-Rastreabilidad-de-Objetivos)
+* ### [Conclusión](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/wiki/Conclusión)
+
+
+## Documento de Arquitectura 
 * ### [Diagrama de clases](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/wiki/Diagrama-de-clases)
 * ### [Metodología de desarrollo](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/wiki/metodología-de-desarrollo)
 * ### [Diseño de mock-up](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/wiki/Diseño-de-mock-up)
