@@ -38,3 +38,21 @@ Figura 18. Representación de Casos de Uso del Sistema.
 Figura 19. Lista de Requisitos No Funcionales.
 
 Figura 20. Diagrama de clases.
+
+Figura 21. Diseño de Mockup.
+
+Figura 22. Código del Index (parte1).
+
+Figura 23. Código del Index (parte2).
+
+Figura 24. Código de la clase reseña.
+
+Figura 25. Código de la clase Usuario.
+
+Figura 26. Código de la clase Prestador.
+
+Figura 27. Última parte del código:Models.
+
+Figura 28. Prueba Unitaria de Guardado de Datos.
+
+Figura 29. Prueba Unitaria de Comprobación de Objetos.
