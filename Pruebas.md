@@ -1,7 +1,14 @@
-![Código de Prueba1](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/blob/main/img/PRUEBASU1.png)
+Las pruebas unitarias o unit testing son una forma de comprobar que un fragmento de código funciona correctamente. Es un procedimiento más de todos los que se llevan a cabo dentro de una metodología ágil de trabajo dentro del procedimiento que conlleva el desarrollo de software. Concretamente consisten en aislar una parte del código y comprobar que funciona a la perfección, es decir, son pequeños tests que validan el comportamiento de un objeto y la lógica.
 
-_Ilustración 27. Código de Pruebas Unitarias (parte1)_
 
-![Código de Prueba2](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/blob/main/img/PRUEBASU2.png)
+Como equipo de desarrollo, se decidió implementar dos pruebas unitarias, para comprobar uno de los métodos mas importantes del contrato inteligente y el otro que indica que si se guardo la información en dicho objeto.
 
-_Ilustración 28. Código de Pruebas Unitarias (parte2)_
+![Código de Pruebas](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/blob/main/img/PRUEBASU1.png)
+_Ilustración 27. Prueba unitaria de guardado de objetos_
+
+‎ 
+
+
+![Código de Pruebas2](https://github.com/Near-University-Tec-de-Tlaxiaco/remi/blob/main/img/PRUEBASU2.png)‎
+
+_Ilustración 28. Prueba unitaria de comprobación de objetos_
