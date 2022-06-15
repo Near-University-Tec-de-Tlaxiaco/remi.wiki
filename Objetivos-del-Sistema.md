@@ -37,6 +37,6 @@ _Tabla 5. Objetivo general._
 ⠀⠀⠀
 
 ## Objetivo del proyecto.
-Desarrollar una aplicación web para la gestión de suscripciones o cuentas para los usuarios, utilizando herramientas de ingeniería de Software y la tecnología blockchain de Near.
+Desarrollar una aplicación web para la contratación de servicios para los usuarios, utilizando herramientas de ingeniería de Software y la tecnología blockchain de Near.
 
 
